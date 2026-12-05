@@ -1,7 +1,55 @@
 {
- "updatedAt": "2026-12-05T07:58:06.704Z",
+ "updatedAt": "2026-12-05T18:06:57.061Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
+  {
+   "name": "Axiom",
+   "slug": "axiom",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/axiom",
+   "twitter": "AxiomExchange",
+   "stale": false,
+   "lastDay": "2026-12-04",
+   "d1": 228884,
+   "d1prev": 0,
+   "d7": 1034979,
+   "d7prev": 1129085,
+   "d30": 5958057,
+   "d30prev": 10912090,
+   "spark": [
+    234236,
+    261762,
+    223535,
+    234180,
+    229060,
+    231427,
+    336822,
+    227638,
+    219887,
+    175591,
+    117610,
+    248395,
+    195554,
+    407430,
+    268268,
+    182598,
+    148591,
+    148690,
+    195414,
+    150953,
+    186809,
+    163735,
+    134893,
+    140782,
+    134289,
+    152269,
+    213360,
+    165395,
+    0,
+    228884
+   ],
+   "rankChange": 17
+  },
   {
    "name": "fomo Wallet",
    "slug": "fomo-wallet",
@@ -9,15 +57,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
    "twitter": "fomo",
    "stale": false,
-   "lastDay": "2026-12-03",
-   "d1": 134508,
-   "d1prev": 127726,
-   "d7": 790222,
-   "d7prev": 891846,
-   "d30": 4749479,
-   "d30prev": 7423332,
+   "lastDay": "2026-12-04",
+   "d1": 112374,
+   "d1prev": 134423,
+   "d7": 793816,
+   "d7prev": 850242,
+   "d30": 4669865,
+   "d30prev": 7615235,
    "spark": [
-    191903,
     180230,
     183142,
     185605,
@@ -46,9 +93,10 @@
     102587,
     114768,
     127726,
-    134508
+    134423,
+    112374
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "Terminal",
@@ -96,7 +144,7 @@
     42952,
     31452
    ],
-   "rankChange": 2
+   "rankChange": 0
   },
   {
    "name": "GMGN",
@@ -144,7 +192,7 @@
     61966,
     27768
    ],
-   "rankChange": 0
+   "rankChange": -2
   },
   {
    "name": "Trojan",
@@ -192,7 +240,7 @@
     9576,
     6668
    ],
-   "rankChange": 2
+   "rankChange": -1
   },
   {
    "name": "Photon",
@@ -239,54 +287,6 @@
     4079,
     4659,
     3103
-   ],
-   "rankChange": 2
-  },
-  {
-   "name": "Bloom Trading Bot",
-   "slug": "bloom-trading-bot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
-   "twitter": "BloomTrading",
-   "stale": false,
-   "lastDay": "2026-12-03",
-   "d1": 2509,
-   "d1prev": 19866,
-   "d7": 29074,
-   "d7prev": 17944,
-   "d30": 105123,
-   "d30prev": 278619,
-   "spark": [
-    5765,
-    4820,
-    2840,
-    4062,
-    2964,
-    1755,
-    3493,
-    3822,
-    2278,
-    4006,
-    1714,
-    1046,
-    3184,
-    5954,
-    5635,
-    4767,
-    2303,
-    2115,
-    2335,
-    3830,
-    1320,
-    3342,
-    2699,
-    1863,
-    1754,
-    1692,
-    213,
-    1177,
-    19866,
-    2509
    ],
    "rankChange": -1
   },
@@ -336,7 +336,7 @@
     1678,
     1382
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "Telemetry",
@@ -384,7 +384,55 @@
     1087,
     985
    ],
-   "rankChange": 1
+   "rankChange": 0
+  },
+  {
+   "name": "Bloom Trading Bot",
+   "slug": "bloom-trading-bot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
+   "twitter": "BloomTrading",
+   "stale": false,
+   "lastDay": "2026-12-04",
+   "d1": 564,
+   "d1prev": 2509,
+   "d7": 27775,
+   "d7prev": 17504,
+   "d30": 99922,
+   "d30prev": 284384,
+   "spark": [
+    4820,
+    2840,
+    4062,
+    2964,
+    1755,
+    3493,
+    3822,
+    2278,
+    4006,
+    1714,
+    1046,
+    3184,
+    5954,
+    5635,
+    4767,
+    2303,
+    2115,
+    2335,
+    3830,
+    1320,
+    3342,
+    2699,
+    1863,
+    1754,
+    1692,
+    213,
+    1177,
+    19866,
+    2509,
+    564
+   ],
+   "rankChange": -3
   },
   {
    "name": "copyfomo",
@@ -393,15 +441,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
    "twitter": "copytop_",
    "stale": false,
-   "lastDay": "2026-12-03",
-   "d1": 302,
-   "d1prev": 228,
-   "d7": 1435,
-   "d7prev": 2707,
-   "d30": 14962,
-   "d30prev": 22081,
+   "lastDay": "2026-12-04",
+   "d1": 223,
+   "d1prev": 302,
+   "d7": 1532,
+   "d7prev": 2270,
+   "d30": 14357,
+   "d30prev": 22909,
    "spark": [
-    828,
     875,
     548,
     647,
@@ -430,9 +477,10 @@
     212,
     168,
     228,
-    302
+    302,
+    223
    ],
-   "rankChange": 4
+   "rankChange": 0
   },
   {
    "name": "SolTradingBot",
@@ -480,7 +528,7 @@
     250,
     164
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "MEVX",
@@ -528,7 +576,7 @@
     236,
     112
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "Matcha",
@@ -576,7 +624,7 @@
     89.85,
     45.89
    ],
-   "rankChange": 3
+   "rankChange": 1
   },
   {
    "name": "FomoMCP",
@@ -624,7 +672,7 @@
     28.35,
     37.17
    ],
-   "rankChange": 3
+   "rankChange": 1
   },
   {
    "name": "Maxbid",
@@ -672,7 +720,7 @@
     16,
     33
    ],
-   "rankChange": 4
+   "rankChange": 2
   },
   {
    "name": "RayBot",
@@ -720,7 +768,7 @@
     24,
     22.95
    ],
-   "rankChange": 2
+   "rankChange": 0
   },
   {
    "name": "Banana Gun",
@@ -768,7 +816,7 @@
     105,
     8.91
    ],
-   "rankChange": -2
+   "rankChange": -4
   },
   {
    "name": "BullX",
@@ -863,55 +911,7 @@
     334,
     0
    ],
-   "rankChange": -7
-  },
-  {
-   "name": "Axiom",
-   "slug": "axiom",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/axiom",
-   "twitter": "AxiomExchange",
-   "stale": false,
-   "lastDay": "2026-12-03",
-   "d1": 0,
-   "d1prev": 165395,
-   "d7": 940988,
-   "d7prev": 1176790,
-   "d30": 6097310,
-   "d30prev": 10543953,
-   "spark": [
-    368137,
-    234236,
-    261762,
-    223535,
-    234180,
-    229060,
-    231427,
-    336822,
-    227638,
-    219887,
-    175591,
-    117610,
-    248395,
-    195554,
-    407430,
-    268268,
-    182598,
-    148591,
-    148690,
-    195414,
-    150953,
-    186809,
-    163735,
-    134893,
-    140782,
-    134289,
-    152269,
-    213360,
-    165395,
-    0
-   ],
-   "rankChange": -17
+   "rankChange": -9
   },
   {
    "name": "Ave.ai",
