@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:57:43.567Z",
+ "updatedAt": "2026-12-07T00:21:45.267Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -15,7 +15,7 @@
    "d7": 1100750,
    "d7prev": 1121276,
    "d30": 5930374,
-   "d30prev": 10483316,
+   "d30prev": 9921578,
    "spark": [
     261762,
     223535,
@@ -63,7 +63,7 @@
    "d7": 785527,
    "d7prev": 835361,
    "d30": 4586958,
-   "d30prev": 7338028,
+   "d30prev": 6952370,
    "spark": [
     183142,
     185605,
@@ -111,7 +111,7 @@
    "d7": 279576,
    "d7prev": 278852,
    "d30": 1638927,
-   "d30prev": 2669103,
+   "d30prev": 2518201,
    "spark": [
     60079,
     73157,
@@ -159,7 +159,7 @@
    "d7": 258301,
    "d7prev": 301948,
    "d30": 1442764,
-   "d30prev": 1908952,
+   "d30prev": 1815648,
    "spark": [
     68067,
     54292,
@@ -207,7 +207,7 @@
    "d7": 50095,
    "d7prev": 54183,
    "d30": 271817,
-   "d30prev": 471639,
+   "d30prev": 448654,
    "spark": [
     11102,
     10773,
@@ -249,15 +249,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/photon",
    "twitter": "tradewithPhoton",
    "stale": false,
-   "lastDay": "2026-12-05",
-   "d1": 2622,
-   "d1prev": 3103,
-   "d7": 24294,
-   "d7prev": 23096,
-   "d30": 130223,
-   "d30prev": 242582,
+   "lastDay": "2026-12-06",
+   "d1": 2494,
+   "d1prev": 2622,
+   "d7": 23729,
+   "d7prev": 23012,
+   "d30": 127079,
+   "d30prev": 233505,
    "spark": [
-    5638,
     5511,
     4321,
     4984,
@@ -286,7 +285,8 @@
     4079,
     4659,
     3103,
-    2622
+    2622,
+    2494
    ],
    "rankChange": 0
   },
@@ -303,7 +303,7 @@
    "d7": 28281,
    "d7prev": 17143,
    "d30": 97362,
-   "d30prev": 274001,
+   "d30prev": 256022,
    "spark": [
     2840,
     4062,
@@ -336,7 +336,27 @@
     564,
     2260
    ],
-   "rankChange": 2
+   "rankChange": 3
+  },
+  {
+   "name": "Candles",
+   "slug": "candles",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/candles",
+   "twitter": "candles_xyz",
+   "stale": false,
+   "lastDay": "2026-12-06",
+   "d1": 1761,
+   "d1prev": 2330,
+   "d7": 4091,
+   "d7prev": 0,
+   "d30": 4091,
+   "d30prev": 0,
+   "spark": [
+    2330,
+    1761
+   ],
+   "rankChange": -1
   },
   {
    "name": "Maestro",
@@ -351,7 +371,7 @@
    "d7": 11574,
    "d7prev": 14303,
    "d30": 78940,
-   "d30prev": 154061,
+   "d30prev": 145569,
    "spark": [
     1405,
     3952,
@@ -387,6 +407,54 @@
    "rankChange": -1
   },
   {
+   "name": "RayBot",
+   "slug": "raybot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/raybot",
+   "twitter": "RayBot_sol",
+   "stale": false,
+   "lastDay": "2026-12-06",
+   "d1": 973,
+   "d1prev": 311,
+   "d7": 1743.51,
+   "d7prev": 938.79,
+   "d30": 9987.300000000001,
+   "d30prev": 18789,
+   "spark": [
+    266,
+    54,
+    2808,
+    182,
+    190,
+    451,
+    59,
+    416,
+    709,
+    356,
+    145,
+    362,
+    57,
+    775,
+    35,
+    440,
+    50,
+    233,
+    60,
+    294,
+    23.3,
+    16.49,
+    262,
+    17.56,
+    220,
+    175,
+    24,
+    22.95,
+    311,
+    973
+   ],
+   "rankChange": 1
+  },
+  {
    "name": "BONKbot",
    "slug": "bonkbot",
    "category": "Telegram Bot",
@@ -399,7 +467,7 @@
    "d7": 4103,
    "d7prev": 3176,
    "d30": 17078,
-   "d30prev": 28898,
+   "d30prev": 26840,
    "spark": [
     299,
     1272,
@@ -432,55 +500,7 @@
     0,
     349
    ],
-   "rankChange": 9
-  },
-  {
-   "name": "RayBot",
-   "slug": "raybot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/raybot",
-   "twitter": "RayBot_sol",
-   "stale": false,
-   "lastDay": "2026-12-05",
-   "d1": 311,
-   "d1prev": 22.95,
-   "d7": 1032.51,
-   "d7prev": 1116.79,
-   "d30": 9351.3,
-   "d30prev": 19275,
-   "spark": [
-    337,
-    266,
-    54,
-    2808,
-    182,
-    190,
-    451,
-    59,
-    416,
-    709,
-    356,
-    145,
-    362,
-    57,
-    775,
-    35,
-    440,
-    50,
-    233,
-    60,
-    294,
-    23.3,
-    16.49,
-    262,
-    17.56,
-    220,
-    175,
-    24,
-    22.95,
-    311
-   ],
-   "rankChange": 6
+   "rankChange": 8
   },
   {
    "name": "MEVX",
@@ -489,15 +509,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/mevx",
    "twitter": "MevX_Official",
    "stale": false,
-   "lastDay": "2026-12-05",
-   "d1": 275,
-   "d1prev": 112,
-   "d7": 1525,
-   "d7prev": 1478,
-   "d30": 9449,
-   "d30prev": 32198,
+   "lastDay": "2026-12-06",
+   "d1": 277,
+   "d1prev": 275,
+   "d7": 1636,
+   "d7prev": 1438,
+   "d30": 9380,
+   "d30prev": 31484,
    "spark": [
-    346,
     498,
     531,
     540,
@@ -526,9 +545,10 @@
     443,
     236,
     112,
-    275
+    275,
+    277
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "SolTradingBot",
@@ -543,7 +563,7 @@
    "d7": 1503,
    "d7prev": 2111,
    "d30": 8869,
-   "d30prev": 14796,
+   "d30prev": 14000,
    "spark": [
     216,
     159,
@@ -576,55 +596,7 @@
     164,
     225
    ],
-   "rankChange": -1
-  },
-  {
-   "name": "Matcha",
-   "slug": "matcha",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/matcha",
-   "twitter": "_matchaxyz",
-   "stale": false,
-   "lastDay": "2026-12-05",
-   "d1": 178,
-   "d1prev": 45.89,
-   "d7": 445.39,
-   "d7prev": 775.98,
-   "d30": 1745.09,
-   "d30prev": 0,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    82.72,
-    255,
-    99.54,
-    86.46,
-    252,
-    132,
-    120,
-    204,
-    10.24,
-    46.8,
-    10.94,
-    20.11,
-    55.21,
-    28.96,
-    27.37,
-    89.85,
-    45.89,
-    178
-   ],
-   "rankChange": 0
+   "rankChange": 2
   },
   {
    "name": "copyfomo",
@@ -639,7 +611,7 @@
    "d7": 1444,
    "d7prev": 2006,
    "d30": 13660,
-   "d30prev": 21997,
+   "d30prev": 20384,
    "spark": [
     548,
     647,
@@ -672,7 +644,7 @@
     223,
     178
    ],
-   "rankChange": -4
+   "rankChange": -1
   },
   {
    "name": "Telemetry",
@@ -687,7 +659,7 @@
    "d7": 3592,
    "d7prev": 1655,
    "d30": 9217,
-   "d30prev": 15567,
+   "d30prev": 14952,
    "spark": [
     210,
     149,
@@ -720,7 +692,55 @@
     985,
     145
    ],
-   "rankChange": -7
+   "rankChange": -6
+  },
+  {
+   "name": "Matcha",
+   "slug": "matcha",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/matcha",
+   "twitter": "_matchaxyz",
+   "stale": false,
+   "lastDay": "2026-12-06",
+   "d1": 66.88,
+   "d1prev": 178,
+   "d7": 492.15999999999997,
+   "d7prev": 544.09,
+   "d30": 1811.9699999999998,
+   "d30prev": 0,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    82.72,
+    255,
+    99.54,
+    86.46,
+    252,
+    132,
+    120,
+    204,
+    10.24,
+    46.8,
+    10.94,
+    20.11,
+    55.21,
+    28.96,
+    27.37,
+    89.85,
+    45.89,
+    178,
+    66.88
+   ],
+   "rankChange": -2
   },
   {
    "name": "FomoMCP",
@@ -729,15 +749,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/fomomcp",
    "twitter": "FomoMCP",
    "stale": false,
-   "lastDay": "2026-12-05",
-   "d1": 24.36,
-   "d1prev": 37.17,
-   "d7": 252.45999999999998,
-   "d7prev": 420.7,
-   "d30": 3544.1599999999994,
-   "d30prev": 6925.88,
+   "lastDay": "2026-12-06",
+   "d1": 54.92,
+   "d1prev": 24.36,
+   "d7": 285.57,
+   "d7prev": 361.08,
+   "d30": 3378.0799999999995,
+   "d30prev": 7142.21,
    "spark": [
-    221,
     213,
     467,
     268,
@@ -766,9 +785,10 @@
     63.39,
     28.35,
     37.17,
-    24.36
+    24.36,
+    54.92
    ],
-   "rankChange": -2
+   "rankChange": 0
   },
   {
    "name": "Banana Gun",
@@ -783,7 +803,7 @@
    "d7": 205.27,
    "d7prev": 118.68,
    "d30": 1043.52,
-   "d30prev": 1797.38,
+   "d30prev": 1727.38,
    "spark": [
     62,
     43,
@@ -831,7 +851,7 @@
    "d7": 366,
    "d7prev": 301.2,
    "d30": 2218.2,
-   "d30prev": 2300.79,
+   "d30prev": 2112.79,
    "spark": [
     75,
     98,
@@ -879,7 +899,7 @@
    "d7": 36.89,
    "d7prev": 6.07,
    "d30": 401.28000000000003,
-   "d30prev": 269.24,
+   "d30prev": 267.96000000000004,
    "spark": [
     34,
     15,
@@ -926,7 +946,7 @@
    "d7": 0,
    "d7prev": 2599,
    "d30": 15596,
-   "d30prev": 34269,
+   "d30prev": 32712,
    "spark": [
     760,
     935,
