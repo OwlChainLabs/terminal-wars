@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T02:00:23.974Z",
+ "updatedAt": "2026-12-15T23:21:19.638Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -9,15 +9,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/axiom",
    "twitter": "AxiomExchange",
    "stale": false,
-   "lastDay": "2026-12-13",
-   "d1": 120586,
-   "d1prev": 147473,
-   "d7": 1041080,
-   "d7prev": 1105153,
-   "d30": 5145835,
-   "d30prev": 8376205,
+   "lastDay": "2026-12-14",
+   "d1": 118762,
+   "d1prev": 120586,
+   "d7": 1005158,
+   "d7prev": 1107568,
+   "d30": 5089006,
+   "d30prev": 8551796,
    "spark": [
-    175591,
     117610,
     248395,
     195554,
@@ -46,7 +45,8 @@
     153402,
     180330,
     147473,
-    120586
+    120586,
+    118762
    ],
    "rankChange": 0
   },
@@ -57,15 +57,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
    "twitter": "fomo",
    "stale": false,
-   "lastDay": "2026-12-13",
-   "d1": 96808,
-   "d1prev": 96462,
-   "d7": 683289,
-   "d7prev": 776876,
-   "d30": 3818415,
-   "d30prev": 6094675,
+   "lastDay": "2026-12-14",
+   "d1": 104100,
+   "d1prev": 96795,
+   "d7": 695968,
+   "d7prev": 765697,
+   "d30": 3750597,
+   "d30prev": 6266580,
    "spark": [
-    171905,
     143399,
     161567,
     184148,
@@ -94,7 +93,8 @@
     108563,
     111507,
     96462,
-    96808
+    96795,
+    104100
    ],
    "rankChange": 0
   },
@@ -201,15 +201,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/trojan",
    "twitter": "TrojanOnSolana",
    "stale": false,
-   "lastDay": "2026-12-13",
-   "d1": 6465,
-   "d1prev": 6214,
-   "d7": 44437,
-   "d7prev": 48958,
-   "d30": 235701,
-   "d30prev": 378275,
+   "lastDay": "2026-12-14",
+   "d1": 6124,
+   "d1prev": 6465,
+   "d7": 44686,
+   "d7prev": 48255,
+   "d30": 231614,
+   "d30prev": 388486,
    "spark": [
-    10211,
     7841,
     10397,
     9370,
@@ -238,7 +237,8 @@
     6240,
     7517,
     6214,
-    6465
+    6465,
+    6124
    ],
    "rankChange": 0
   },
@@ -393,15 +393,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
    "twitter": "BloomTrading",
    "stale": false,
-   "lastDay": "2026-12-13",
-   "d1": 2054,
-   "d1prev": 2160,
-   "d7": 14061,
-   "d7prev": 29982,
-   "d30": 89596,
-   "d30prev": 165166,
+   "lastDay": "2026-12-14",
+   "d1": 2053,
+   "d1prev": 2054,
+   "d7": 13445,
+   "d7prev": 32438,
+   "d30": 89935,
+   "d30prev": 166880,
    "spark": [
-    1714,
     1046,
     3184,
     5954,
@@ -430,7 +429,8 @@
     2018,
     2277,
     2160,
-    2054
+    2054,
+    2053
    ],
    "rankChange": -2
   },
@@ -483,6 +483,102 @@
    "rankChange": 0
   },
   {
+   "name": "SolTradingBot",
+   "slug": "soltradingbot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
+   "twitter": "SolTradingBot",
+   "stale": false,
+   "lastDay": "2026-12-14",
+   "d1": 342,
+   "d1prev": 131,
+   "d7": 1633,
+   "d7prev": 1413,
+   "d30": 8058,
+   "d30prev": 10836,
+   "spark": [
+    237,
+    361,
+    260,
+    817,
+    345,
+    308,
+    235,
+    169,
+    395,
+    476,
+    205,
+    227,
+    362,
+    277,
+    163,
+    175,
+    335,
+    191,
+    250,
+    164,
+    225,
+    121,
+    127,
+    199,
+    219,
+    235,
+    278,
+    229,
+    131,
+    342
+   ],
+   "rankChange": 4
+  },
+  {
+   "name": "copyfomo",
+   "slug": "copyfomo",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
+   "twitter": "copytop_",
+   "stale": false,
+   "lastDay": "2026-12-14",
+   "d1": 174,
+   "d1prev": 1.15,
+   "d7": 1700.15,
+   "d7prev": 1435,
+   "d30": 9654.15,
+   "d30prev": 17858,
+   "spark": [
+    906,
+    597,
+    319,
+    635,
+    618,
+    563,
+    530,
+    628,
+    400,
+    284,
+    100,
+    202,
+    126,
+    266,
+    133,
+    212,
+    168,
+    228,
+    302,
+    223,
+    178,
+    153,
+    183,
+    49,
+    120,
+    0,
+    983,
+    373,
+    1.15,
+    174
+   ],
+   "rankChange": 6
+  },
+  {
    "name": "MEVX",
    "slug": "mevx",
    "category": "Telegram Bot",
@@ -528,7 +624,7 @@
     432,
     171
    ],
-   "rankChange": 0
+   "rankChange": -2
   },
   {
    "name": "Telemetry",
@@ -576,55 +672,7 @@
     182,
     166
    ],
-   "rankChange": 4
-  },
-  {
-   "name": "SolTradingBot",
-   "slug": "soltradingbot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
-   "twitter": "SolTradingBot",
-   "stale": false,
-   "lastDay": "2026-12-13",
-   "d1": 131,
-   "d1prev": 229,
-   "d7": 1418,
-   "d7prev": 1461,
-   "d30": 8025,
-   "d30prev": 10527,
-   "spark": [
-    309,
-    237,
-    361,
-    260,
-    817,
-    345,
-    308,
-    235,
-    169,
-    395,
-    476,
-    205,
-    227,
-    362,
-    277,
-    163,
-    175,
-    335,
-    191,
-    250,
-    164,
-    225,
-    121,
-    127,
-    199,
-    219,
-    235,
-    278,
-    229,
-    131
-   ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "Matcha",
@@ -672,7 +720,7 @@
     11.6,
     41.99
    ],
-   "rankChange": 4
+   "rankChange": 2
   },
   {
    "name": "Maxbid",
@@ -720,7 +768,7 @@
     386,
     40
    ],
-   "rankChange": -3
+   "rankChange": -4
   },
   {
    "name": "FomoMCP",
@@ -768,7 +816,7 @@
     23.36,
     33.3
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "RayBot",
@@ -816,7 +864,7 @@
     212,
     13.82
    ],
-   "rankChange": -2
+   "rankChange": -5
   },
   {
    "name": "BullX",
@@ -864,54 +912,6 @@
     0.79,
     4.64
    ]
-  },
-  {
-   "name": "copyfomo",
-   "slug": "copyfomo",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
-   "twitter": "copytop_",
-   "stale": false,
-   "lastDay": "2026-12-13",
-   "d1": 1.15,
-   "d1prev": 373,
-   "d7": 1709.15,
-   "d7prev": 1464,
-   "d30": 9698.15,
-   "d30prev": 17640,
-   "spark": [
-    218,
-    906,
-    597,
-    319,
-    635,
-    618,
-    563,
-    530,
-    628,
-    400,
-    284,
-    100,
-    202,
-    126,
-    266,
-    133,
-    212,
-    168,
-    228,
-    302,
-    223,
-    178,
-    153,
-    183,
-    49,
-    120,
-    0,
-    983,
-    373,
-    1.15
-   ],
-   "rankChange": -5
   },
   {
    "name": "Ave.ai",
