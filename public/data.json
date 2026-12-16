@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T11:47:30.786Z",
+ "updatedAt": "2026-12-16T21:11:12.355Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -58,11 +58,11 @@
    "twitter": "fomo",
    "stale": false,
    "lastDay": "2026-12-15",
-   "d1": 103946,
-   "d1prev": 104100,
-   "d7": 713847,
+   "d1": 103945,
+   "d1prev": 104095,
+   "d7": 713841,
    "d7prev": 736993,
-   "d30": 3711142,
+   "d30": 3711136,
    "d30prev": 6111487,
    "spark": [
     161567,
@@ -93,8 +93,8 @@
     111507,
     96462,
     96795,
-    104100,
-    103946
+    104095,
+    103945
    ],
    "rankChange": 0
   },
@@ -298,11 +298,11 @@
    "twitter": "BloomTrading",
    "stale": false,
    "lastDay": "2026-12-15",
-   "d1": 2169,
+   "d1": 2175,
    "d1prev": 2053,
-   "d7": 14689,
+   "d7": 14695,
    "d7prev": 32186,
-   "d30": 91058,
+   "d30": 91064,
    "d30prev": 159721,
    "spark": [
     3184,
@@ -334,9 +334,9 @@
     2160,
     2054,
     2053,
-    2169
+    2175
    ],
-   "rankChange": 2
+   "rankChange": 3
   },
   {
    "name": "moonshot.money",
@@ -347,44 +347,44 @@
    "stale": false,
    "lastDay": "2026-12-15",
    "d1": 1993,
-   "d1prev": 0.06,
-   "d7": 1993.2,
-   "d7prev": 1.9500000000000002,
-   "d30": 1997.34,
-   "d30prev": 39836.23,
+   "d1prev": 2358,
+   "d7": 14238,
+   "d7prev": 15487,
+   "d30": 61679,
+   "d30prev": 41896.23,
    "spark": [
+    1805,
+    1900,
+    2847,
+    2563,
+    3501,
+    2379,
+    1933,
+    2073,
+    3144,
+    2469,
+    1628,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0.13,
-    0,
-    0,
-    0,
-    0,
-    2.06,
-    0,
-    0,
-    0.9,
-    0.47,
-    0,
-    0,
-    0.3,
-    0.28,
-    0.01,
-    0,
-    0.13,
-    0,
-    0,
-    0.06,
+    1838,
+    1747,
+    2127,
+    1574,
+    3256,
+    3203,
+    2339,
+    2141,
+    1555,
+    1419,
+    1906,
+    1575,
+    2476,
+    2069,
+    1861,
+    2358,
     1993
    ],
-   "rankChange": 12
+   "rankChange": 0
   },
   {
    "name": "Maestro",
@@ -432,7 +432,7 @@
     2096,
     1688
    ],
-   "rankChange": -1
+   "rankChange": 0
   },
   {
    "name": "Candles",
@@ -528,7 +528,7 @@
     557,
     809
    ],
-   "rankChange": -1
+   "rankChange": 0
   },
   {
    "name": "SolTradingBot",
@@ -538,11 +538,11 @@
    "twitter": "SolTradingBot",
    "stale": false,
    "lastDay": "2026-12-15",
-   "d1": 663,
+   "d1": 666,
    "d1prev": 342,
-   "d7": 2097,
+   "d7": 2100,
    "d7prev": 1277,
-   "d30": 8484,
+   "d30": 8487,
    "d30prev": 10586,
    "spark": [
     361,
@@ -574,9 +574,9 @@
     229,
     131,
     342,
-    663
+    666
    ],
-   "rankChange": 0
+   "rankChange": 1
   },
   {
    "name": "BONKbot",
@@ -624,7 +624,7 @@
     451,
     415
    ],
-   "rankChange": -2
+   "rankChange": -1
   },
   {
    "name": "Telemetry",
@@ -672,7 +672,7 @@
     166,
     271
    ],
-   "rankChange": 0
+   "rankChange": 2
   },
   {
    "name": "MEVX",
@@ -720,55 +720,7 @@
     171,
     227
    ],
-   "rankChange": -2
-  },
-  {
-   "name": "copyfomo",
-   "slug": "copyfomo",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
-   "twitter": "copytop_",
-   "stale": false,
-   "lastDay": "2026-12-14",
-   "d1": 174,
-   "d1prev": 1.15,
-   "d7": 1700.15,
-   "d7prev": 1435,
-   "d30": 9654.15,
-   "d30prev": 17066,
-   "spark": [
-    906,
-    597,
-    319,
-    635,
-    618,
-    563,
-    530,
-    628,
-    400,
-    284,
-    100,
-    202,
-    126,
-    266,
-    133,
-    212,
-    168,
-    228,
-    302,
-    223,
-    178,
-    153,
-    183,
-    49,
-    120,
-    0,
-    983,
-    373,
-    1.15,
-    174
-   ],
-   "rankChange": 3
+   "rankChange": 0
   },
   {
    "name": "RayBot",
@@ -816,7 +768,55 @@
     13.82,
     159
    ],
-   "rankChange": 1
+   "rankChange": 4
+  },
+  {
+   "name": "copyfomo",
+   "slug": "copyfomo",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
+   "twitter": "copytop_",
+   "stale": false,
+   "lastDay": "2026-12-15",
+   "d1": 138,
+   "d1prev": 174,
+   "d7": 1789.15,
+   "d7prev": 1316,
+   "d30": 8886.15,
+   "d30prev": 17972,
+   "spark": [
+    597,
+    319,
+    635,
+    618,
+    563,
+    530,
+    628,
+    400,
+    284,
+    100,
+    202,
+    126,
+    266,
+    133,
+    212,
+    168,
+    228,
+    302,
+    223,
+    178,
+    153,
+    183,
+    49,
+    120,
+    0,
+    983,
+    373,
+    1.15,
+    174,
+    138
+   ],
+   "rankChange": -3
   },
   {
    "name": "Matcha",
@@ -864,7 +864,7 @@
     41.99,
     33.27
    ],
-   "rankChange": -3
+   "rankChange": -1
   },
   {
    "name": "Maxbid",
@@ -912,7 +912,7 @@
     40,
     19
    ],
-   "rankChange": -3
+   "rankChange": -1
   },
   {
    "name": "FomoMCP",
@@ -960,7 +960,7 @@
     33.3,
     14.43
    ],
-   "rankChange": -3
+   "rankChange": -1
   },
   {
    "name": "BullX",
