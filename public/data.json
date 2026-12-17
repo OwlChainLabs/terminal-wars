@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T09:59:44.025Z",
+ "updatedAt": "2026-12-17T17:57:08.058Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -9,15 +9,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/axiom",
    "twitter": "AxiomExchange",
    "stale": false,
-   "lastDay": "2026-12-15",
-   "d1": 136072,
-   "d1prev": 118762,
-   "d7": 984595,
-   "d7prev": 1050843,
-   "d30": 5107468,
-   "d30prev": 7969903,
+   "lastDay": "2026-12-16",
+   "d1": 143007,
+   "d1prev": 136072,
+   "d7": 999632,
+   "d7prev": 1013418,
+   "d30": 5002080,
+   "d30prev": 8218298,
    "spark": [
-    248395,
     195554,
     407430,
     268268,
@@ -46,7 +45,8 @@
     147473,
     120586,
     118762,
-    136072
+    136072,
+    143007
    ],
    "rankChange": 0
   },
@@ -57,15 +57,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
    "twitter": "fomo",
    "stale": false,
-   "lastDay": "2026-12-15",
-   "d1": 103945,
-   "d1prev": 104095,
-   "d7": 713841,
-   "d7prev": 736993,
-   "d30": 3711136,
-   "d30prev": 5886210,
+   "lastDay": "2026-12-16",
+   "d1": 112935,
+   "d1prev": 103912,
+   "d7": 734269,
+   "d7prev": 701741,
+   "d30": 3662471,
+   "d30prev": 6047777,
    "spark": [
-    161567,
     184148,
     265840,
     228913,
@@ -94,7 +93,8 @@
     96462,
     96795,
     104095,
-    103945
+    103912,
+    112935
    ],
    "rankChange": 0
   },
@@ -154,11 +154,11 @@
    "twitter": "Pumpfun",
    "stale": false,
    "lastDay": "2026-12-16",
-   "d1": 43452,
-   "d1prev": 47175,
-   "d7": 308922,
+   "d1": 45524,
+   "d1prev": 47104,
+   "d7": 310252,
    "d7prev": 257571,
-   "d30": 1289539,
+   "d30": 1290869,
    "d30prev": 1697721,
    "spark": [
     56356,
@@ -184,13 +184,13 @@
     40111,
     37663,
     38823,
-    51217,
-    41786,
-    40118,
-    40189,
-    44985,
-    47175,
-    43452
+    50982,
+    41507,
+    39970,
+    40075,
+    45090,
+    47104,
+    45524
    ],
    "rankChange": -1
   },
@@ -345,15 +345,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
    "twitter": "BloomTrading",
    "stale": false,
-   "lastDay": "2026-12-15",
-   "d1": 2175,
-   "d1prev": 2053,
-   "d7": 14695,
-   "d7prev": 32186,
-   "d30": 91064,
-   "d30prev": 151001,
+   "lastDay": "2026-12-16",
+   "d1": 2337,
+   "d1prev": 2175,
+   "d7": 15074,
+   "d7prev": 14278,
+   "d30": 90217,
+   "d30prev": 154185,
    "spark": [
-    3184,
     5954,
     5635,
     4767,
@@ -382,9 +381,10 @@
     2160,
     2054,
     2053,
-    2175
+    2175,
+    2337
    ],
-   "rankChange": 0
+   "rankChange": -1
   },
   {
    "name": "moonshot.money",
@@ -393,15 +393,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/moonshot.money",
    "twitter": "moonshot",
    "stale": false,
-   "lastDay": "2026-12-15",
-   "d1": 1993,
-   "d1prev": 2358,
-   "d7": 14238,
-   "d7prev": 15487,
-   "d30": 61679,
-   "d30prev": 40256.23,
+   "lastDay": "2026-12-16",
+   "d1": 1663,
+   "d1prev": 1993,
+   "d7": 13995,
+   "d7prev": 15819,
+   "d30": 61537,
+   "d30prev": 42061.23,
    "spark": [
-    1805,
     1900,
     2847,
     2563,
@@ -430,9 +429,10 @@
     2069,
     1861,
     2358,
-    1993
+    1993,
+    1663
    ],
-   "rankChange": -2
+   "rankChange": -1
   },
   {
    "name": "Candles",
@@ -531,54 +531,6 @@
    "rankChange": 0
   },
   {
-   "name": "SolTradingBot",
-   "slug": "soltradingbot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
-   "twitter": "SolTradingBot",
-   "stale": false,
-   "lastDay": "2026-12-15",
-   "d1": 666,
-   "d1prev": 342,
-   "d7": 2100,
-   "d7prev": 1277,
-   "d30": 8487,
-   "d30prev": 10139,
-   "spark": [
-    361,
-    260,
-    817,
-    345,
-    308,
-    235,
-    169,
-    395,
-    476,
-    205,
-    227,
-    362,
-    277,
-    163,
-    175,
-    335,
-    191,
-    250,
-    164,
-    225,
-    121,
-    127,
-    199,
-    219,
-    235,
-    278,
-    229,
-    131,
-    342,
-    666
-   ],
-   "rankChange": 1
-  },
-  {
    "name": "BONKbot",
    "slug": "bonkbot",
    "category": "Telegram Bot",
@@ -624,7 +576,7 @@
     415,
     542
    ],
-   "rankChange": -1
+   "rankChange": 1
   },
   {
    "name": "Telemetry",
@@ -672,7 +624,55 @@
     271,
     461
    ],
-   "rankChange": 0
+   "rankChange": 1
+  },
+  {
+   "name": "SolTradingBot",
+   "slug": "soltradingbot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
+   "twitter": "SolTradingBot",
+   "stale": false,
+   "lastDay": "2026-12-16",
+   "d1": 419,
+   "d1prev": 666,
+   "d7": 2300,
+   "d7prev": 1305,
+   "d30": 8545,
+   "d30prev": 10500,
+   "spark": [
+    260,
+    817,
+    345,
+    308,
+    235,
+    169,
+    395,
+    476,
+    205,
+    227,
+    362,
+    277,
+    163,
+    175,
+    335,
+    191,
+    250,
+    164,
+    225,
+    121,
+    127,
+    199,
+    219,
+    235,
+    278,
+    229,
+    131,
+    342,
+    666,
+    419
+   ],
+   "rankChange": -2
   },
   {
    "name": "copyfomo",
@@ -681,15 +681,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
    "twitter": "copytop_",
    "stale": false,
-   "lastDay": "2026-12-15",
-   "d1": 138,
-   "d1prev": 174,
-   "d7": 1789.15,
-   "d7prev": 1316,
-   "d30": 8886.15,
-   "d30prev": 17349,
+   "lastDay": "2026-12-16",
+   "d1": 224,
+   "d1prev": 138,
+   "d7": 1893.15,
+   "d7prev": 1208,
+   "d30": 8513.15,
+   "d30prev": 17946,
    "spark": [
-    597,
     319,
     635,
     618,
@@ -718,9 +717,10 @@
     373,
     1.15,
     174,
-    138
+    138,
+    224
    ],
-   "rankChange": 1
+   "rankChange": 2
   },
   {
    "name": "MEVX",
@@ -816,7 +816,7 @@
     159,
     77.04
    ],
-   "rankChange": 0
+   "rankChange": -1
   },
   {
    "name": "Matcha",
