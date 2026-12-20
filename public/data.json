@@ -1,7 +1,55 @@
 {
- "updatedAt": "2026-12-20T05:13:51.115Z",
+ "updatedAt": "2026-12-20T12:31:24.268Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
+  {
+   "name": "Axiom",
+   "slug": "axiom",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/axiom",
+   "twitter": "AxiomExchange",
+   "stale": false,
+   "lastDay": "2026-12-19",
+   "d1": 89936,
+   "d1prev": 0,
+   "d7": 763977,
+   "d7prev": 1059186,
+   "d30": 4376378,
+   "d30prev": 8030656,
+   "spark": [
+    182598,
+    148591,
+    148690,
+    195414,
+    150953,
+    186809,
+    163735,
+    134893,
+    140782,
+    134289,
+    152269,
+    213360,
+    165395,
+    169955,
+    120652,
+    144830,
+    138692,
+    154684,
+    156635,
+    127970,
+    153402,
+    180330,
+    147473,
+    120586,
+    118762,
+    136072,
+    143007,
+    155614,
+    0,
+    89936
+   ],
+   "rankChange": 19
+  },
   {
    "name": "fomo Wallet",
    "slug": "fomo-wallet",
@@ -9,15 +57,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
    "twitter": "fomo",
    "stale": false,
-   "lastDay": "2026-12-18",
-   "d1": 89952,
-   "d1prev": 99749,
-   "d7": 703869,
-   "d7prev": 675012,
-   "d30": 3402153,
-   "d30prev": 5782875,
+   "lastDay": "2026-12-19",
+   "d1": 83359,
+   "d1prev": 89952,
+   "d7": 690766,
+   "d7prev": 674168,
+   "d30": 3256599,
+   "d30prev": 6011788,
    "spark": [
-    228913,
     150299,
     120493,
     117320,
@@ -46,9 +93,10 @@
     103912,
     112904,
     99749,
-    89952
+    89952,
+    83359
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "GMGN",
@@ -96,7 +144,7 @@
     40811,
     35407
    ],
-   "rankChange": 2
+   "rankChange": 0
   },
   {
    "name": "Terminal",
@@ -144,7 +192,7 @@
     41039,
     31900
    ],
-   "rankChange": 0
+   "rankChange": -2
   },
   {
    "name": "Trojan",
@@ -192,7 +240,7 @@
     6823,
     5102
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "Photon",
@@ -240,7 +288,7 @@
     2695,
     2196
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "Bloom Trading Bot",
@@ -249,15 +297,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
    "twitter": "BloomTrading",
    "stale": false,
-   "lastDay": "2026-12-18",
-   "d1": 1891,
-   "d1prev": 1492,
-   "d7": 14162,
-   "d7prev": 15500,
-   "d30": 82011,
-   "d30prev": 135798,
+   "lastDay": "2026-12-19",
+   "d1": 1760,
+   "d1prev": 1891,
+   "d7": 13762,
+   "d7prev": 15400,
+   "d30": 79004,
+   "d30prev": 140565,
    "spark": [
-    4767,
     2303,
     2115,
     2335,
@@ -286,57 +333,10 @@
     2175,
     2337,
     1492,
-    1891
+    1891,
+    1760
    ],
-   "rankChange": 3
-  },
-  {
-   "name": "moonshot.money",
-   "slug": "moonshot.money",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/moonshot.money",
-   "twitter": "moonshot",
-   "stale": false,
-   "lastDay": "2026-12-18",
-   "d1": 1799,
-   "d1prev": 1595,
-   "d7": 13338,
-   "d7prev": 13411,
-   "d30": 60184,
-   "d30prev": 41516.23,
-   "spark": [
-    2563,
-    3501,
-    2379,
-    1933,
-    2073,
-    3144,
-    2469,
-    1628,
-    0,
-    0,
-    1838,
-    1747,
-    2127,
-    1574,
-    3256,
-    3203,
-    2339,
-    2141,
-    1555,
-    1419,
-    1906,
-    1575,
-    2476,
-    2069,
-    1861,
-    2358,
-    1993,
-    1663,
-    1595,
-    1799
-   ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "Maestro",
@@ -384,7 +384,55 @@
     1599,
     1360
    ],
-   "rankChange": -1
+   "rankChange": 0
+  },
+  {
+   "name": "moonshot.money",
+   "slug": "moonshot.money",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/moonshot.money",
+   "twitter": "moonshot",
+   "stale": false,
+   "lastDay": "2026-12-19",
+   "d1": 1297,
+   "d1prev": 1799,
+   "d7": 12566,
+   "d7prev": 13141,
+   "d30": 58918,
+   "d30prev": 44079.23,
+   "spark": [
+    3501,
+    2379,
+    1933,
+    2073,
+    3144,
+    2469,
+    1628,
+    0,
+    0,
+    1838,
+    1747,
+    2127,
+    1574,
+    3256,
+    3203,
+    2339,
+    2141,
+    1555,
+    1419,
+    1906,
+    1575,
+    2476,
+    2069,
+    1861,
+    2358,
+    1993,
+    1663,
+    1595,
+    1799,
+    1297
+   ],
+   "rankChange": -2
   },
   {
    "name": "Candles",
@@ -432,7 +480,7 @@
     896,
     1019
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "SolTradingBot",
@@ -441,15 +489,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
    "twitter": "SolTradingBot",
    "stale": false,
-   "lastDay": "2026-12-18",
-   "d1": 486,
-   "d1prev": 383,
-   "d7": 2726,
-   "d7prev": 1850,
-   "d30": 10317,
-   "d30prev": 15290,
+   "lastDay": "2026-12-19",
+   "d1": 490,
+   "d1prev": 486,
+   "d7": 2988,
+   "d7prev": 1730,
+   "d30": 10130,
+   "d30prev": 15967,
    "spark": [
-    677,
     499,
     381,
     377,
@@ -478,9 +525,10 @@
     666,
     419,
     383,
-    486
+    486,
+    490
    ],
-   "rankChange": 4
+   "rankChange": 1
   },
   {
    "name": "BONKbot",
@@ -528,7 +576,7 @@
     417,
     382
    ],
-   "rankChange": 2
+   "rankChange": 1
   },
   {
    "name": "Pepeboost",
@@ -576,7 +624,7 @@
     651,
     327
    ],
-   "rankChange": 0
+   "rankChange": -2
   },
   {
    "name": "MEVX",
@@ -624,55 +672,7 @@
     269,
     273
    ],
-   "rankChange": 2
-  },
-  {
-   "name": "copyfomo",
-   "slug": "copyfomo",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
-   "twitter": "copytop_",
-   "stale": false,
-   "lastDay": "2026-12-18",
-   "d1": 194,
-   "d1prev": 0,
-   "d7": 1104.15,
-   "d7prev": 1666,
-   "d30": 7753.15,
-   "d30prev": 16658,
-   "spark": [
-    618,
-    563,
-    530,
-    628,
-    400,
-    284,
-    100,
-    202,
-    126,
-    266,
-    133,
-    212,
-    168,
-    228,
-    302,
-    223,
-    178,
-    153,
-    183,
-    49,
-    120,
-    0,
-    983,
-    373,
-    1.15,
-    174,
-    138,
-    224,
-    0,
-    194
-   ],
-   "rankChange": 7
+   "rankChange": 0
   },
   {
    "name": "Telemetry",
@@ -723,6 +723,54 @@
    "rankChange": 1
   },
   {
+   "name": "copyfomo",
+   "slug": "copyfomo",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
+   "twitter": "copytop_",
+   "stale": false,
+   "lastDay": "2026-12-19",
+   "d1": 104,
+   "d1prev": 194,
+   "d7": 835.15,
+   "d7prev": 1861,
+   "d30": 7239.15,
+   "d30prev": 17276,
+   "spark": [
+    563,
+    530,
+    628,
+    400,
+    284,
+    100,
+    202,
+    126,
+    266,
+    133,
+    212,
+    168,
+    228,
+    302,
+    223,
+    178,
+    153,
+    183,
+    49,
+    120,
+    0,
+    983,
+    373,
+    1.15,
+    174,
+    138,
+    224,
+    0,
+    194,
+    104
+   ],
+   "rankChange": -1
+  },
+  {
    "name": "Matcha",
    "slug": "matcha",
    "category": "Trading App",
@@ -768,7 +816,7 @@
     54.51,
     64.45
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "BullX",
@@ -862,7 +910,7 @@
     0.05,
     1.93
    ],
-   "rankChange": 2
+   "rankChange": 1
   },
   {
    "name": "RayBot",
@@ -910,55 +958,7 @@
     662,
     0
    ],
-   "rankChange": -7
-  },
-  {
-   "name": "Axiom",
-   "slug": "axiom",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/axiom",
-   "twitter": "AxiomExchange",
-   "stale": false,
-   "lastDay": "2026-12-18",
-   "d1": 0,
-   "d1prev": 155614,
-   "d7": 821514,
-   "d7prev": 1056543,
-   "d30": 4554710,
-   "d30prev": 7762388,
-   "spark": [
-    268268,
-    182598,
-    148591,
-    148690,
-    195414,
-    150953,
-    186809,
-    163735,
-    134893,
-    140782,
-    134289,
-    152269,
-    213360,
-    165395,
-    169955,
-    120652,
-    144830,
-    138692,
-    154684,
-    156635,
-    127970,
-    153402,
-    180330,
-    147473,
-    120586,
-    118762,
-    136072,
-    143007,
-    155614,
-    0
-   ],
-   "rankChange": -18
+   "rankChange": -9
   },
   {
    "name": "Maxbid",
@@ -1054,7 +1054,7 @@
     0,
     0
    ],
-   "rankChange": -1
+   "rankChange": 0
   }
  ]
 }
