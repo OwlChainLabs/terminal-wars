@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:31:24.268Z",
+ "updatedAt": "2026-12-20T19:24:08.801Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -58,11 +58,11 @@
    "twitter": "fomo",
    "stale": false,
    "lastDay": "2026-12-19",
-   "d1": 83359,
-   "d1prev": 89952,
-   "d7": 690766,
+   "d1": 83366,
+   "d1prev": 89935,
+   "d7": 690756,
    "d7prev": 674168,
-   "d30": 3256599,
+   "d30": 3256589,
    "d30prev": 6011788,
    "spark": [
     150299,
@@ -93,8 +93,8 @@
     103912,
     112904,
     99749,
-    89952,
-    83359
+    89935,
+    83366
    ],
    "rankChange": -1
   },
