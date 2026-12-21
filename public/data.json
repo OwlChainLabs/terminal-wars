@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:30:33.838Z",
+ "updatedAt": "2026-12-21T10:46:55.403Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -48,7 +48,7 @@
     0,
     89936
    ],
-   "rankChange": 19
+   "rankChange": 18
   },
   {
    "name": "fomo Wallet",
@@ -105,15 +105,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/gmgn",
    "twitter": "gmgnai",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 35407,
-   "d1prev": 40811,
-   "d7": 232644,
-   "d7prev": 231507,
-   "d30": 1124181,
-   "d30prev": 1878266,
+   "lastDay": "2026-12-20",
+   "d1": 42798,
+   "d1prev": 35407,
+   "d7": 235703,
+   "d7prev": 231578,
+   "d30": 1113399,
+   "d30prev": 1931846,
    "spark": [
-    53580,
     48022,
     49131,
     28847,
@@ -142,9 +141,10 @@
     48645,
     0,
     40811,
-    35407
+    35407,
+    42798
    ],
-   "rankChange": 0
+   "rankChange": -1
   },
   {
    "name": "Terminal",
@@ -153,15 +153,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/terminal",
    "twitter": "Pumpfun",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 31900,
-   "d1prev": 41039,
-   "d7": 299383,
-   "d7prev": 281921,
-   "d30": 1217809,
-   "d30prev": 1619789,
+   "lastDay": "2026-12-20",
+   "d1": 33600,
+   "d1prev": 31900,
+   "d7": 292908,
+   "d7prev": 289131,
+   "d30": 1210303,
+   "d30prev": 1660895,
    "spark": [
-    41106,
     35571,
     34895,
     63764,
@@ -190,9 +189,10 @@
     45524,
     48651,
     41039,
-    31900
+    31900,
+    33600
    ],
-   "rankChange": -2
+   "rankChange": -1
   },
   {
    "name": "Trojan",
@@ -201,15 +201,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/trojan",
    "twitter": "TrojanOnSolana",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 5102,
-   "d1prev": 6823,
-   "d7": 42648,
-   "d7prev": 43601,
-   "d30": 206178,
-   "d30prev": 345943,
+   "lastDay": "2026-12-20",
+   "d1": 5410,
+   "d1prev": 5102,
+   "d7": 41593,
+   "d7prev": 44437,
+   "d30": 203423,
+   "d30prev": 354108,
    "spark": [
-    8165,
     7486,
     7992,
     8472,
@@ -238,7 +237,8 @@
     7067,
     4798,
     6823,
-    5102
+    5102,
+    5410
    ],
    "rankChange": -1
   },
@@ -250,11 +250,11 @@
    "twitter": "tradewithPhoton",
    "stale": false,
    "lastDay": "2026-12-20",
-   "d1": 2268,
+   "d1": 2331,
    "d1prev": 2196,
-   "d7": 18955,
+   "d7": 19018,
    "d7prev": 20534,
-   "d30": 92833,
+   "d30": 92896,
    "d30prev": 171700,
    "spark": [
     3518,
@@ -286,7 +286,7 @@
     2499,
     2695,
     2196,
-    2268
+    2331
    ],
    "rankChange": -1
   },
@@ -297,15 +297,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
    "twitter": "BloomTrading",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 1760,
-   "d1prev": 1891,
-   "d7": 13762,
-   "d7prev": 15400,
-   "d30": 79004,
-   "d30prev": 128441,
+   "lastDay": "2026-12-20",
+   "d1": 2191,
+   "d1prev": 1760,
+   "d7": 13899,
+   "d7prev": 14061,
+   "d30": 78892,
+   "d30prev": 130744,
    "spark": [
-    2303,
     2115,
     2335,
     3830,
@@ -334,9 +333,10 @@
     2337,
     1492,
     1891,
-    1760
+    1760,
+    2191
    ],
-   "rankChange": -1
+   "rankChange": 0
   },
   {
    "name": "Maestro",
@@ -345,15 +345,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/maestro",
    "twitter": "MaestroBots",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 1360,
-   "d1prev": 1599,
-   "d7": 13415,
-   "d7prev": 10304,
-   "d30": 53539,
-   "d30prev": 103969,
+   "lastDay": "2026-12-20",
+   "d1": 1335,
+   "d1prev": 1360,
+   "d7": 12911,
+   "d7prev": 10572,
+   "d30": 52678,
+   "d30prev": 106165,
    "spark": [
-    2196,
     1747,
     2517,
     2510,
@@ -382,7 +381,8 @@
     2464,
     2369,
     1599,
-    1360
+    1360,
+    1335
    ],
    "rankChange": 0
   },
@@ -432,7 +432,55 @@
     1799,
     1297
    ],
-   "rankChange": -2
+   "rankChange": -3
+  },
+  {
+   "name": "BONKbot",
+   "slug": "bonkbot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/bonkbot",
+   "twitter": "bonkbot_io",
+   "stale": false,
+   "lastDay": "2026-12-20",
+   "d1": 994,
+   "d1prev": 382,
+   "d7": 3673,
+   "d7prev": 5749,
+   "d30": 17546,
+   "d30prev": 17780,
+   "spark": [
+    737,
+    240,
+    199,
+    1043,
+    375,
+    113,
+    339,
+    867,
+    1072,
+    378,
+    1496,
+    474,
+    334,
+    0,
+    349,
+    108,
+    171,
+    277,
+    991,
+    1170,
+    2187,
+    500,
+    453,
+    451,
+    415,
+    542,
+    472,
+    417,
+    382,
+    994
+   ],
+   "rankChange": 1
   },
   {
    "name": "Candles",
@@ -442,11 +490,11 @@
    "twitter": "candles_xyz",
    "stale": false,
    "lastDay": "2026-12-20",
-   "d1": 760,
+   "d1": 754,
    "d1prev": 1019,
-   "d7": 10008,
+   "d7": 10002,
    "d7prev": 14774,
-   "d30": 98614,
+   "d30": 98608,
    "d30prev": 290719,
    "spark": [
     3970,
@@ -478,9 +526,9 @@
     2028,
     896,
     1019,
-    760
+    754
    ],
-   "rankChange": -1
+   "rankChange": -2
   },
   {
    "name": "SolTradingBot",
@@ -528,55 +576,7 @@
     486,
     490
    ],
-   "rankChange": 0
-  },
-  {
-   "name": "BONKbot",
-   "slug": "bonkbot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/bonkbot",
-   "twitter": "bonkbot_io",
-   "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 382,
-   "d1prev": 417,
-   "d7": 3132,
-   "d7prev": 5404,
-   "d30": 17038,
-   "d30prev": 17294,
-   "spark": [
-    486,
-    737,
-    240,
-    199,
-    1043,
-    375,
-    113,
-    339,
-    867,
-    1072,
-    378,
-    1496,
-    474,
-    334,
-    0,
-    349,
-    108,
-    171,
-    277,
-    991,
-    1170,
-    2187,
-    500,
-    453,
-    451,
-    415,
-    542,
-    472,
-    417,
-    382
-   ],
-   "rankChange": 0
+   "rankChange": -2
   },
   {
    "name": "Pepeboost",
@@ -585,15 +585,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/pepeboost",
    "twitter": "PepeBoost888",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 327,
-   "d1prev": 651,
-   "d7": 4801,
-   "d7prev": 3786,
-   "d30": 13682,
-   "d30prev": 14597,
+   "lastDay": "2026-12-20",
+   "d1": 398,
+   "d1prev": 327,
+   "d7": 4700,
+   "d7prev": 4094,
+   "d30": 13646,
+   "d30prev": 15031,
    "spark": [
-    434,
     267,
     182,
     312,
@@ -622,9 +621,10 @@
     1262,
     694,
     651,
-    327
+    327,
+    398
    ],
-   "rankChange": -3
+   "rankChange": -1
   },
   {
    "name": "RayBot",
@@ -672,7 +672,7 @@
     0,
     288
    ],
-   "rankChange": 5
+   "rankChange": 4
   },
   {
    "name": "MEVX",
@@ -682,11 +682,11 @@
    "twitter": "MevX_Official",
    "stale": false,
    "lastDay": "2026-12-20",
-   "d1": 243,
+   "d1": 239,
    "d1prev": 273,
-   "d7": 1399,
+   "d7": 1395,
    "d7prev": 2061,
-   "d30": 6955,
+   "d30": 6951,
    "d30prev": 11895,
    "spark": [
     224,
@@ -718,7 +718,7 @@
     115,
     269,
     273,
-    243
+    239
    ],
    "rankChange": -2
   },
@@ -729,15 +729,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/telemetry",
    "twitter": "bonkbot_io",
    "stale": false,
-   "lastDay": "2026-12-19",
-   "d1": 161,
-   "d1prev": 137,
-   "d7": 1609,
-   "d7prev": 1390,
-   "d30": 8467,
-   "d30prev": 10210,
+   "lastDay": "2026-12-20",
+   "d1": 171,
+   "d1prev": 161,
+   "d7": 1598,
+   "d7prev": 1371,
+   "d30": 8452,
+   "d30prev": 10396,
    "spark": [
-    186,
     35,
     110,
     193,
@@ -766,7 +765,8 @@
     461,
     231,
     137,
-    161
+    161,
+    171
    ],
    "rankChange": -1
   },
@@ -826,11 +826,11 @@
    "twitter": "_matchaxyz",
    "stale": false,
    "lastDay": "2026-12-20",
-   "d1": 64.49,
+   "d1": 50.49,
    "d1prev": 64.45,
-   "d7": 342.18,
+   "d7": 328.18,
    "d7prev": 1147.08,
-   "d30": 2848.2599999999998,
+   "d30": 2834.2599999999998,
    "d30prev": 5027,
    "spark": [
     87,
@@ -862,7 +862,7 @@
     28.46,
     54.51,
     64.45,
-    64.49
+    50.49
    ],
    "rankChange": -2
   },
@@ -1013,15 +1013,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/maxbid",
    "twitter": "maxbidbro",
    "stale": false,
-   "lastDay": "2026-12-19",
+   "lastDay": "2026-12-20",
    "d1": 0,
-   "d1prev": 0.06,
-   "d7": 499.06,
-   "d7prev": 386.19,
-   "d30": 1677.45,
-   "d30prev": 2244.79,
+   "d1prev": 0,
+   "d7": 113.06,
+   "d7prev": 766.95,
+   "d30": 1594.45,
+   "d30prev": 2327.79,
    "spark": [
-    83,
     42,
     70,
     37,
@@ -1050,9 +1049,10 @@
     54,
     0,
     0.06,
+    0,
     0
    ],
-   "rankChange": -2
+   "rankChange": 0
   },
   {
    "name": "Ave.ai",
@@ -1061,20 +1061,20 @@
    "logo": "https://icons.llamao.fi/icons/protocols/ave.ai",
    "twitter": "AveaiGlobal",
    "stale": false,
-   "lastDay": "2026-12-19",
+   "lastDay": "2026-12-20",
    "d1": 0,
    "d1prev": 0,
    "d7": 0,
    "d7prev": 0,
-   "d30": 4050,
-   "d30prev": 22696,
+   "d30": 3178,
+   "d30prev": 23568,
    "spark": [
-    872,
     579,
     624,
     728,
     673,
     574,
+    0,
     0,
     0,
     0,
