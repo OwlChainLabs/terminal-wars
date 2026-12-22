@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T02:43:16.664Z",
+ "updatedAt": "2026-12-22T10:24:44.215Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -384,7 +384,7 @@
     1760,
     2191
    ],
-   "rankChange": -1
+   "rankChange": 0
   },
   {
    "name": "Maestro",
@@ -432,7 +432,7 @@
     1335,
     1936
    ],
-   "rankChange": -1
+   "rankChange": 0
   },
   {
    "name": "moonshot.money",
@@ -441,15 +441,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/moonshot.money",
    "twitter": "moonshot",
    "stale": false,
-   "lastDay": "2026-12-20",
-   "d1": 1842,
-   "d1prev": 1297,
-   "d7": 12547,
-   "d7prev": 12861,
-   "d30": 57259,
-   "d30prev": 42181.229999999996,
+   "lastDay": "2026-12-21",
+   "d1": 1720,
+   "d1prev": 1842,
+   "d7": 11909,
+   "d7prev": 13664,
+   "d30": 56600,
+   "d30prev": 44560.229999999996,
    "spark": [
-    2379,
     1933,
     2073,
     3144,
@@ -478,9 +477,10 @@
     1595,
     1799,
     1297,
-    1842
+    1842,
+    1720
    ],
-   "rankChange": -1
+   "rankChange": -3
   },
   {
    "name": "Candles",
@@ -723,6 +723,54 @@
    "rankChange": 2
   },
   {
+   "name": "Telemetry",
+   "slug": "telemetry",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/telemetry",
+   "twitter": "bonkbot_io",
+   "stale": false,
+   "lastDay": "2026-12-21",
+   "d1": 276,
+   "d1prev": 171,
+   "d7": 1708,
+   "d7prev": 1434,
+   "d30": 8693,
+   "d30prev": 10255,
+   "spark": [
+    110,
+    193,
+    130,
+    235,
+    384,
+    449,
+    154,
+    157,
+    401,
+    388,
+    429,
+    1087,
+    985,
+    145,
+    201,
+    103,
+    260,
+    214,
+    300,
+    129,
+    183,
+    182,
+    166,
+    271,
+    461,
+    231,
+    137,
+    161,
+    171,
+    276
+   ],
+   "rankChange": 0
+  },
+  {
    "name": "MEVX",
    "slug": "mevx",
    "category": "Telegram Bot",
@@ -768,55 +816,7 @@
     239,
     198
    ],
-   "rankChange": -1
-  },
-  {
-   "name": "Telemetry",
-   "slug": "telemetry",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/telemetry",
-   "twitter": "bonkbot_io",
-   "stale": false,
-   "lastDay": "2026-12-20",
-   "d1": 171,
-   "d1prev": 161,
-   "d7": 1598,
-   "d7prev": 1371,
-   "d30": 8452,
-   "d30prev": 10220,
-   "spark": [
-    35,
-    110,
-    193,
-    130,
-    235,
-    384,
-    449,
-    154,
-    157,
-    401,
-    388,
-    429,
-    1087,
-    985,
-    145,
-    201,
-    103,
-    260,
-    214,
-    300,
-    129,
-    183,
-    182,
-    166,
-    271,
-    461,
-    231,
-    137,
-    161,
-    171
-   ],
-   "rankChange": -1
+   "rankChange": -2
   },
   {
    "name": "Matcha",
