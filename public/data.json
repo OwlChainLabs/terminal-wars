@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:29:25.953Z",
+ "updatedAt": "2026-12-23T10:18:49.100Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -153,15 +153,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/terminal",
    "twitter": "Pumpfun",
    "stale": false,
-   "lastDay": "2026-12-21",
-   "d1": 33747,
-   "d1prev": 33600,
-   "d7": 281565,
-   "d7prev": 294110,
-   "d30": 1208479,
-   "d30prev": 1565039,
+   "lastDay": "2026-12-22",
+   "d1": 43559,
+   "d1prev": 33747,
+   "d7": 278020,
+   "d7prev": 303551,
+   "d30": 1217143,
+   "d30prev": 1599934,
    "spark": [
-    34895,
     63764,
     40131,
     47784,
@@ -190,7 +189,8 @@
     41039,
     31900,
     33600,
-    33747
+    33747,
+    43559
    ],
    "rankChange": -1
   },
@@ -201,15 +201,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/trojan",
    "twitter": "TrojanOnSolana",
    "stale": false,
-   "lastDay": "2026-12-21",
-   "d1": 7463,
-   "d1prev": 5410,
-   "d7": 42932,
-   "d7prev": 44686,
-   "d30": 203400,
-   "d30prev": 329056,
+   "lastDay": "2026-12-22",
+   "d1": 7896,
+   "d1prev": 7463,
+   "d7": 44559,
+   "d7prev": 44875,
+   "d30": 203304,
+   "d30prev": 337048,
    "spark": [
-    7992,
     8472,
     8157,
     9174,
@@ -238,9 +237,10 @@
     6823,
     5102,
     5410,
-    7463
+    7463,
+    7896
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "Photon",
@@ -250,11 +250,11 @@
    "twitter": "tradewithPhoton",
    "stale": false,
    "lastDay": "2026-12-22",
-   "d1": 3524,
+   "d1": 3470,
    "d1prev": 3392,
-   "d7": 19606,
+   "d7": 19552,
    "d7prev": 21126,
-   "d30": 93151,
+   "d30": 93097,
    "d30prev": 163074,
    "spark": [
     3665,
@@ -286,7 +286,7 @@
     2196,
     2331,
     3392,
-    3524
+    3470
    ],
    "rankChange": 1
   },
@@ -435,6 +435,54 @@
    "rankChange": 1
   },
   {
+   "name": "Pepeboost",
+   "slug": "pepeboost",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/pepeboost",
+   "twitter": "PepeBoost888",
+   "stale": false,
+   "lastDay": "2026-12-22",
+   "d1": 1357,
+   "d1prev": 619,
+   "d7": 5308,
+   "d7prev": 4416,
+   "d30": 15173,
+   "d30prev": 15480,
+   "spark": [
+    312,
+    892,
+    0,
+    529,
+    0,
+    482,
+    80,
+    0,
+    271,
+    668,
+    508,
+    0,
+    470,
+    191,
+    418,
+    628,
+    271,
+    771,
+    739,
+    768,
+    499,
+    559,
+    809,
+    1262,
+    694,
+    651,
+    327,
+    398,
+    619,
+    1357
+   ],
+   "rankChange": 2
+  },
+  {
    "name": "Candles",
    "slug": "candles",
    "category": "Trading App",
@@ -480,7 +528,7 @@
     1029,
     937
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "SolTradingBot",
@@ -531,54 +579,6 @@
    "rankChange": 1
   },
   {
-   "name": "Pepeboost",
-   "slug": "pepeboost",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/pepeboost",
-   "twitter": "PepeBoost888",
-   "stale": false,
-   "lastDay": "2026-12-21",
-   "d1": 619,
-   "d1prev": 398,
-   "d7": 4760,
-   "d7prev": 4235,
-   "d30": 13998,
-   "d30prev": 15298,
-   "spark": [
-    182,
-    312,
-    892,
-    0,
-    529,
-    0,
-    482,
-    80,
-    0,
-    271,
-    668,
-    508,
-    0,
-    470,
-    191,
-    418,
-    628,
-    271,
-    771,
-    739,
-    768,
-    499,
-    559,
-    809,
-    1262,
-    694,
-    651,
-    327,
-    398,
-    619
-   ],
-   "rankChange": 2
-  },
-  {
    "name": "BONKbot",
    "slug": "bonkbot",
    "category": "Telegram Bot",
@@ -624,7 +624,7 @@
     474,
     302
    ],
-   "rankChange": 0
+   "rankChange": 1
   },
   {
    "name": "copyfomo",
@@ -816,7 +816,7 @@
     5537,
     166
    ],
-   "rankChange": -12
+   "rankChange": -11
   },
   {
    "name": "Matcha",
@@ -826,11 +826,11 @@
    "twitter": "_matchaxyz",
    "stale": false,
    "lastDay": "2026-12-22",
-   "d1": 50.69,
+   "d1": 50.61,
    "d1prev": 115,
-   "d7": 418.61,
+   "d7": 418.53000000000003,
    "d7prev": 737.34,
-   "d30": 2659.95,
+   "d30": 2659.87,
    "d30prev": 4896,
    "spark": [
     128,
@@ -862,7 +862,7 @@
     64.45,
     50.49,
     115,
-    50.69
+    50.61
    ],
    "rankChange": 0
   },
