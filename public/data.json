@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:26:21.418Z",
+ "updatedAt": "2026-12-25T10:44:02.690Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -288,7 +288,7 @@
     2709,
     2119
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "moonshot.money",
@@ -336,55 +336,7 @@
     1610,
     1659
    ],
-   "rankChange": 2
-  },
-  {
-   "name": "Maestro",
-   "slug": "maestro",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/maestro",
-   "twitter": "MaestroBots",
-   "stale": false,
-   "lastDay": "2026-12-23",
-   "d1": 1514,
-   "d1prev": 2922,
-   "d7": 13035,
-   "d7prev": 12227,
-   "d30": 52276,
-   "d30prev": 96906,
-   "spark": [
-    2376,
-    2855,
-    2075,
-    1328,
-    642,
-    1042,
-    1648,
-    2145,
-    2034,
-    1678,
-    1382,
-    1645,
-    1571,
-    1271,
-    2005,
-    1317,
-    1307,
-    1809,
-    1024,
-    1839,
-    2096,
-    1688,
-    2464,
-    2369,
-    1599,
-    1360,
-    1335,
-    1936,
-    2922,
-    1514
-   ],
-   "rankChange": -2
+   "rankChange": 1
   },
   {
    "name": "Candles",
@@ -432,7 +384,55 @@
     1059,
     1297
    ],
-   "rankChange": 2
+   "rankChange": 3
+  },
+  {
+   "name": "Maestro",
+   "slug": "maestro",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/maestro",
+   "twitter": "MaestroBots",
+   "stale": false,
+   "lastDay": "2026-12-24",
+   "d1": 1182,
+   "d1prev": 1514,
+   "d7": 11848,
+   "d7prev": 13289,
+   "d30": 51082,
+   "d30prev": 99282,
+   "spark": [
+    2855,
+    2075,
+    1328,
+    642,
+    1042,
+    1648,
+    2145,
+    2034,
+    1678,
+    1382,
+    1645,
+    1571,
+    1271,
+    2005,
+    1317,
+    1307,
+    1809,
+    1024,
+    1839,
+    2096,
+    1688,
+    2464,
+    2369,
+    1599,
+    1360,
+    1335,
+    1936,
+    2922,
+    1514,
+    1182
+   ],
+   "rankChange": 0
   },
   {
    "name": "Pepeboost",
@@ -441,15 +441,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/pepeboost",
    "twitter": "PepeBoost888",
    "stale": false,
-   "lastDay": "2026-12-23",
-   "d1": 1188,
-   "d1prev": 1357,
-   "d7": 5234,
-   "d7prev": 5407,
-   "d30": 16049,
-   "d30prev": 14107,
+   "lastDay": "2026-12-24",
+   "d1": 895,
+   "d1prev": 1188,
+   "d7": 5435,
+   "d7prev": 5330,
+   "d30": 16052,
+   "d30prev": 14999,
    "spark": [
-    892,
     0,
     529,
     0,
@@ -478,7 +477,8 @@
     398,
     619,
     1357,
-    1188
+    1188,
+    895
    ],
    "rankChange": 0
   },
@@ -585,15 +585,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/telemetry",
    "twitter": "bonkbot_io",
    "stale": false,
-   "lastDay": "2026-12-23",
-   "d1": 229,
-   "d1prev": 237,
-   "d7": 1442,
-   "d7prev": 1692,
-   "d30": 8856,
-   "d30prev": 9495,
+   "lastDay": "2026-12-24",
+   "d1": 280,
+   "d1prev": 229,
+   "d7": 1491,
+   "d7prev": 1623,
+   "d30": 9006,
+   "d30prev": 9625,
    "spark": [
-    130,
     235,
     384,
     449,
@@ -622,7 +621,8 @@
     171,
     276,
     237,
-    229
+    229,
+    280
    ],
    "rankChange": 2
   },
@@ -672,7 +672,7 @@
     2699,
     187
    ],
-   "rankChange": -6
+   "rankChange": -7
   },
   {
    "name": "MEVX",
@@ -682,11 +682,11 @@
    "twitter": "MevX_Official",
    "stale": false,
    "lastDay": "2026-12-24",
-   "d1": 151,
+   "d1": 150,
    "d1prev": 211,
-   "d7": 1597,
+   "d7": 1596,
    "d7prev": 1545,
-   "d30": 6841,
+   "d30": 6840,
    "d30prev": 11224,
    "spark": [
     309,
@@ -718,7 +718,7 @@
     198,
     256,
     211,
-    151
+    150
    ],
    "rankChange": 1
   },
@@ -866,15 +866,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/maxbid",
    "twitter": "maxbidbro",
    "stale": false,
-   "lastDay": "2026-12-23",
-   "d1": 0.98,
-   "d1prev": 0,
-   "d7": 1.45,
-   "d7prev": 818,
-   "d30": 1446.8400000000001,
-   "d30prev": 2265.79,
+   "lastDay": "2026-12-24",
+   "d1": 0.2,
+   "d1prev": 0.98,
+   "d7": 1.65,
+   "d7prev": 800,
+   "d30": 1387.04,
+   "d30prev": 2325.79,
    "spark": [
-    60,
     68,
     13,
     45,
@@ -903,7 +902,8 @@
     0,
     0.41,
     0,
-    0.98
+    0.98,
+    0.2
    ],
    "rankChange": 1
   },
