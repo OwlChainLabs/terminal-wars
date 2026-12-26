@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T18:47:20.383Z",
+ "updatedAt": "2026-12-26T01:16:32.866Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -15,7 +15,7 @@
    "d7": 699633,
    "d7prev": 1001844,
    "d30": 4159829,
-   "d30prev": 7232327,
+   "d30prev": 6900067,
    "spark": [
     186809,
     163735,
@@ -56,14 +56,14 @@
    "category": "Trading App",
    "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
    "twitter": "fomo",
-   "stale": false,
+   "stale": true,
    "lastDay": "2026-12-22",
    "d1": 107882,
    "d1prev": 90780,
    "d7": 671399,
    "d7prev": 713808,
    "d30": 3153922,
-   "d30prev": 5271961,
+   "d30prev": 5072502,
    "spark": [
     125575,
     120410,
@@ -95,8 +95,7 @@
     86800,
     90780,
     107882
-   ],
-   "rankChange": 0
+   ]
   },
   {
    "name": "GMGN",
@@ -111,7 +110,7 @@
    "d7": 299746,
    "d7prev": 251355,
    "d30": 1119158,
-   "d30prev": 1813211,
+   "d30prev": 1741296,
    "spark": [
     55802,
     33636,
@@ -159,7 +158,7 @@
    "d7": 258638,
    "d7prev": 307645,
    "d30": 1187765,
-   "d30prev": 1608156,
+   "d30prev": 1533020,
    "spark": [
     47784,
     48034,
@@ -207,7 +206,7 @@
    "d7": 47229,
    "d7prev": 44454,
    "d30": 201210,
-   "d30prev": 330310,
+   "d30prev": 315705,
    "spark": [
     9174,
     7770,
@@ -243,54 +242,6 @@
    "rankChange": 0
   },
   {
-   "name": "Photon",
-   "slug": "photon",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/photon",
-   "twitter": "tradewithPhoton",
-   "stale": false,
-   "lastDay": "2026-12-24",
-   "d1": 2119,
-   "d1prev": 2709,
-   "d7": 18912,
-   "d7prev": 21739,
-   "d30": 90067,
-   "d30prev": 160497,
-   "spark": [
-    3823,
-    2583,
-    2711,
-    2978,
-    3059,
-    2914,
-    3858,
-    4079,
-    4659,
-    3103,
-    2622,
-    2436,
-    3000,
-    2736,
-    2404,
-    2451,
-    3875,
-    3552,
-    2516,
-    2944,
-    3384,
-    2969,
-    2499,
-    2695,
-    2196,
-    2331,
-    3392,
-    3470,
-    2709,
-    2119
-   ],
-   "rankChange": 0
-  },
-  {
    "name": "moonshot.money",
    "slug": "moonshot.money",
    "category": "Trading App",
@@ -303,7 +254,7 @@
    "d7": 11842,
    "d7prev": 14015,
    "d30": 54634,
-   "d30prev": 80432,
+   "d30prev": 77395,
    "spark": [
     2469,
     1628,
@@ -336,7 +287,55 @@
     1659,
     1915
    ],
-   "rankChange": 0
+   "rankChange": 1
+  },
+  {
+   "name": "Photon",
+   "slug": "photon",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/photon",
+   "twitter": "tradewithPhoton",
+   "stale": false,
+   "lastDay": "2026-12-25",
+   "d1": 1538,
+   "d1prev": 2119,
+   "d7": 17755,
+   "d7prev": 20559,
+   "d30": 87782,
+   "d30prev": 157109,
+   "spark": [
+    2583,
+    2711,
+    2978,
+    3059,
+    2914,
+    3858,
+    4079,
+    4659,
+    3103,
+    2622,
+    2436,
+    3000,
+    2736,
+    2404,
+    2451,
+    3875,
+    3552,
+    2516,
+    2944,
+    3384,
+    2969,
+    2499,
+    2695,
+    2196,
+    2331,
+    3392,
+    3470,
+    2709,
+    2119,
+    1538
+   ],
+   "rankChange": -1
   },
   {
    "name": "Bloom Trading Bot",
@@ -384,55 +383,7 @@
     187,
     1528
    ],
-   "rankChange": 7
-  },
-  {
-   "name": "Candles",
-   "slug": "candles",
-   "category": "Trading App",
-   "logo": "https://icons.llamao.fi/icons/protocols/candles",
-   "twitter": "candles_xyz",
-   "stale": false,
-   "lastDay": "2026-12-24",
-   "d1": 1297,
-   "d1prev": 1059,
-   "d7": 6991,
-   "d7prev": 12882,
-   "d30": 79264,
-   "d30prev": 277481,
-   "spark": [
-    8635,
-    5639,
-    3542,
-    2816,
-    3190,
-    3172,
-    3606,
-    4482,
-    6712,
-    4369,
-    2330,
-    1673,
-    1822,
-    1948,
-    2640,
-    2815,
-    2185,
-    1432,
-    1932,
-    2596,
-    1264,
-    1445,
-    2028,
-    896,
-    1019,
-    754,
-    1029,
-    937,
-    1059,
-    1297
-   ],
-   "rankChange": 1
+   "rankChange": 6
   },
   {
    "name": "Maestro",
@@ -447,7 +398,7 @@
    "d7": 11848,
    "d7prev": 13289,
    "d30": 51082,
-   "d30prev": 99282,
+   "d30prev": 94907,
    "spark": [
     2855,
     2075,
@@ -480,7 +431,7 @@
     1514,
     1182
    ],
-   "rankChange": -2
+   "rankChange": -1
   },
   {
    "name": "Pepeboost",
@@ -495,7 +446,7 @@
    "d7": 5435,
    "d7prev": 5330,
    "d30": 16052,
-   "d30prev": 14999,
+   "d30prev": 13821,
    "spark": [
     0,
     529,
@@ -528,6 +479,54 @@
     1188,
     895
    ],
+   "rankChange": 0
+  },
+  {
+   "name": "Candles",
+   "slug": "candles",
+   "category": "Trading App",
+   "logo": "https://icons.llamao.fi/icons/protocols/candles",
+   "twitter": "candles_xyz",
+   "stale": false,
+   "lastDay": "2026-12-25",
+   "d1": 884,
+   "d1prev": 1297,
+   "d7": 6979,
+   "d7prev": 11593,
+   "d30": 71513,
+   "d30prev": 281051,
+   "spark": [
+    5639,
+    3542,
+    2816,
+    3190,
+    3172,
+    3606,
+    4482,
+    6712,
+    4369,
+    2330,
+    1673,
+    1822,
+    1948,
+    2640,
+    2815,
+    2185,
+    1432,
+    1932,
+    2596,
+    1264,
+    1445,
+    2028,
+    896,
+    1019,
+    754,
+    1029,
+    937,
+    1059,
+    1297,
+    884
+   ],
    "rankChange": -2
   },
   {
@@ -543,7 +542,7 @@
    "d7": 3486,
    "d7prev": 5020,
    "d30": 17020,
-   "d30prev": 17291,
+   "d30prev": 16699,
    "spark": [
     375,
     113,
@@ -591,7 +590,7 @@
    "d7": 1491,
    "d7prev": 1623,
    "d30": 9006,
-   "d30prev": 9625,
+   "d30prev": 8868,
    "spark": [
     235,
     384,
@@ -639,7 +638,7 @@
    "d7": 3052,
    "d7prev": 2526,
    "d30": 9860,
-   "d30prev": 15944,
+   "d30prev": 15736,
    "spark": [
     284,
     351,
@@ -687,7 +686,7 @@
    "d7": 1654,
    "d7prev": 1893.15,
    "d30": 6190.15,
-   "d30prev": 17428,
+   "d30prev": 16888,
    "spark": [
     100,
     202,
@@ -729,15 +728,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/mevx",
    "twitter": "MevX_Official",
    "stale": false,
-   "lastDay": "2026-12-24",
-   "d1": 150,
-   "d1prev": 211,
-   "d7": 1596,
-   "d7prev": 1545,
-   "d30": 6840,
-   "d30prev": 11224,
+   "lastDay": "2026-12-25",
+   "d1": 114,
+   "d1prev": 150,
+   "d7": 1441,
+   "d7prev": 1574,
+   "d30": 6645,
+   "d30prev": 11163,
    "spark": [
-    309,
     143,
     151,
     181,
@@ -766,9 +764,10 @@
     198,
     256,
     211,
-    150
+    150,
+    114
    ],
-   "rankChange": -2
+   "rankChange": -1
   },
   {
    "name": "Matcha",
@@ -777,15 +776,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/matcha",
    "twitter": "_matchaxyz",
    "stale": false,
-   "lastDay": "2026-12-24",
-   "d1": 58.55,
-   "d1prev": 22.67,
-   "d7": 416.2800000000001,
-   "d7prev": 357.81,
-   "d30": 2494.09,
-   "d30prev": 4860,
+   "lastDay": "2026-12-25",
+   "d1": 66.18,
+   "d1prev": 58.55,
+   "d7": 427.95000000000005,
+   "d7prev": 341.84,
+   "d30": 2356.2700000000004,
+   "d30prev": 4985,
    "spark": [
-    204,
     10,
     47,
     10,
@@ -814,9 +812,10 @@
     115,
     50.61,
     22.67,
-    58.55
+    58.55,
+    66.18
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "BullX",
@@ -830,10 +829,9 @@
    "d1prev": 0.79,
    "d7": 36.89,
    "d7prev": 6.07,
-   "d30": 292.1500000000001,
+   "d30": 277.15000000000003,
    "d30prev": 0,
    "spark": [
-    15,
     32,
     15,
     60,
@@ -872,7 +870,7 @@
    "d7": 1.65,
    "d7prev": 800,
    "d30": 1387.04,
-   "d30prev": 2325.79,
+   "d30prev": 2272.79,
    "spark": [
     68,
     13,
@@ -905,7 +903,7 @@
     0.98,
     0.2
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "RayBot",
@@ -914,15 +912,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/raybot",
    "twitter": "RayBot_sol",
    "stale": false,
-   "lastDay": "2026-12-24",
+   "lastDay": "2026-12-25",
    "d1": 0,
-   "d1prev": 117,
-   "d7": 6770,
-   "d7prev": 531.89,
-   "d30": 10403.830000000002,
-   "d30prev": 13772,
+   "d1prev": 0,
+   "d7": 6108,
+   "d7prev": 1171.3600000000001,
+   "d30": 10343.830000000002,
+   "d30prev": 13285,
    "spark": [
-    60,
     294,
     23.3,
     16.49,
@@ -951,9 +948,10 @@
     5537,
     166,
     117,
+    0,
     0
    ],
-   "rankChange": -2
+   "rankChange": 0
   },
   {
    "name": "Ave.ai",
@@ -968,7 +966,7 @@
    "d7": 8663,
    "d7prev": 23600,
    "d30": 76637,
-   "d30prev": 108872,
+   "d30prev": 104910,
    "spark": [
     3317,
     3438,
