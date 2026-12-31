@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T06:39:57.941Z",
+ "updatedAt": "2026-12-31T17:18:01.399Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -9,15 +9,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/axiom",
    "twitter": "AxiomExchange",
    "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 147303,
-   "d1prev": 135833,
-   "d7": 868274,
-   "d7prev": 750723,
-   "d30": 4020064,
-   "d30prev": 6334457,
+   "lastDay": "2026-12-30",
+   "d1": 137991,
+   "d1prev": 147303,
+   "d7": 878041,
+   "d7prev": 735940,
+   "d30": 4005786,
+   "d30prev": 6486726,
    "spark": [
-    152269,
     213360,
     165395,
     169955,
@@ -46,7 +45,8 @@
     125946,
     107761,
     135833,
-    147303
+    147303,
+    137991
    ],
    "rankChange": 0
   },
@@ -58,11 +58,11 @@
    "twitter": "fomo",
    "stale": false,
    "lastDay": "2026-12-29",
-   "d1": 90912,
+   "d1": 90903,
    "d1prev": 84710,
-   "d7": 612379,
+   "d7": 612370,
    "d7prev": 671399,
-   "d30": 2951934,
+   "d30": 2951925,
    "d30prev": 4822599,
    "spark": [
     102587,
@@ -94,7 +94,7 @@
     81092,
     70283,
     84710,
-    90912
+    90903
    ],
    "rankChange": 0
   },
@@ -106,11 +106,11 @@
    "twitter": "Pumpfun",
    "stale": false,
    "lastDay": "2026-12-30",
-   "d1": 40215,
-   "d1prev": 34837,
-   "d7": 212367,
+   "d1": 40982,
+   "d1prev": 34756,
+   "d7": 213156,
    "d7prev": 273559,
-   "d30": 1124583,
+   "d30": 1125372,
    "d30prev": 1511815,
    "spark": [
     33130,
@@ -136,13 +136,13 @@
     33780,
     44447,
     40946,
-    33454,
-    24072,
-    31982,
-    18267,
-    29540,
-    34837,
-    40215
+    33404,
+    24088,
+    31989,
+    18311,
+    29626,
+    34756,
+    40982
    ],
    "rankChange": 1
   },
@@ -288,7 +288,7 @@
     1970,
     4101
    ],
-   "rankChange": 4
+   "rankChange": 5
   },
   {
    "name": "Ave.ai",
@@ -297,15 +297,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/ave.ai",
    "twitter": "AveaiGlobal",
    "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 3334,
-   "d1prev": 2907,
-   "d7": 14809,
-   "d7prev": 16041,
-   "d30": 77350,
-   "d30prev": 100907,
+   "lastDay": "2026-12-30",
+   "d1": 3333,
+   "d1prev": 3334,
+   "d7": 18142,
+   "d7prev": 11552,
+   "d30": 77904,
+   "d30prev": 103686,
    "spark": [
-    2779,
     2580,
     3557,
     3924,
@@ -334,7 +333,8 @@
     3229,
     2128,
     2907,
-    3334
+    3334,
+    3333
    ],
    "rankChange": -1
   },
@@ -393,15 +393,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/moonshot.money",
    "twitter": "moonshot",
    "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 2297,
-   "d1prev": 1898,
-   "d7": 11970,
-   "d7prev": 11526,
-   "d30": 57095,
-   "d30prev": 68789,
+   "lastDay": "2026-12-30",
+   "d1": 1895,
+   "d1prev": 2297,
+   "d7": 12206,
+   "d7prev": 11522,
+   "d30": 57243,
+   "d30prev": 70536,
    "spark": [
-    1747,
     2127,
     1574,
     3256,
@@ -430,57 +429,10 @@
     1527,
     1551,
     1898,
-    2297
+    2297,
+    1895
    ],
-   "rankChange": 2
-  },
-  {
-   "name": "Bloom Trading Bot",
-   "slug": "bloom-trading-bot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
-   "twitter": "BloomTrading",
-   "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 2296,
-   "d1prev": 2317,
-   "d7": 10797,
-   "d7prev": 14344,
-   "d30": 73412,
-   "d30prev": 94222,
-   "spark": [
-    213,
-    1177,
-    19866,
-    2509,
-    564,
-    2260,
-    3393,
-    2669,
-    925,
-    1958,
-    2018,
-    2277,
-    2160,
-    2054,
-    2053,
-    2175,
-    2337,
-    1492,
-    1891,
-    1760,
-    2191,
-    1974,
-    2699,
-    187,
-    1528,
-    1643,
-    1465,
-    1361,
-    2317,
-    2296
-   ],
-   "rankChange": -2
+   "rankChange": -1
   },
   {
    "name": "Maestro",
@@ -528,7 +480,7 @@
     2077,
     1736
    ],
-   "rankChange": -2
+   "rankChange": 0
   },
   {
    "name": "Pepeboost",
@@ -576,7 +528,7 @@
     521,
     548
    ],
-   "rankChange": 1
+   "rankChange": 2
   },
   {
    "name": "MEVX",
@@ -672,7 +624,7 @@
     364,
     492
    ],
-   "rankChange": 1
+   "rankChange": 2
   },
   {
    "name": "SolTradingBot",
@@ -681,15 +633,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
    "twitter": "SolTradingBot",
    "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 426,
-   "d1prev": 360,
-   "d7": 2088,
-   "d7prev": 3460,
-   "d30": 10085,
-   "d30prev": 14535,
+   "lastDay": "2026-12-30",
+   "d1": 382,
+   "d1prev": 426,
+   "d7": 2327,
+   "d7prev": 3184,
+   "d30": 10293,
+   "d30prev": 14709,
    "spark": [
-    174,
     336,
     222,
     288,
@@ -718,9 +669,10 @@
     282,
     340,
     360,
-    426
+    426,
+    382
    ],
-   "rankChange": 1
+   "rankChange": 0
   },
   {
    "name": "Maxbid",
@@ -768,7 +720,7 @@
     137,
     214
    ],
-   "rankChange": 3
+   "rankChange": 4
   },
   {
    "name": "Telemetry",
@@ -825,15 +777,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
    "twitter": "copytop_",
    "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 170,
-   "d1prev": 366,
-   "d7": 1485,
-   "d7prev": 1374,
-   "d30": 6344.15,
-   "d30prev": 15633,
+   "lastDay": "2026-12-30",
+   "d1": 149,
+   "d1prev": 170,
+   "d7": 1347,
+   "d7prev": 1437,
+   "d30": 6281.15,
+   "d30prev": 15845,
    "spark": [
-    212,
     168,
     228,
     302,
@@ -862,9 +813,10 @@
     183,
     120,
     366,
-    170
+    170,
+    149
    ],
-   "rankChange": -4
+   "rankChange": 1
   },
   {
    "name": "Matcha",
@@ -912,7 +864,7 @@
     14.49,
     85.63
    ],
-   "rankChange": 1
+   "rankChange": 2
   },
   {
    "name": "RayBot",
@@ -960,7 +912,7 @@
     1068,
     52
    ],
-   "rankChange": -8
+   "rankChange": -7
   },
   {
    "name": "BullX",
@@ -979,6 +931,54 @@
    "spark": [
     4.64
    ]
+  },
+  {
+   "name": "Bloom Trading Bot",
+   "slug": "bloom-trading-bot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
+   "twitter": "BloomTrading",
+   "stale": false,
+   "lastDay": "2026-12-30",
+   "d1": 0,
+   "d1prev": 2296,
+   "d7": 10610,
+   "d7prev": 12194,
+   "d30": 73199,
+   "d30prev": 94435,
+   "spark": [
+    1177,
+    19866,
+    2509,
+    564,
+    2260,
+    3393,
+    2669,
+    925,
+    1958,
+    2018,
+    2277,
+    2160,
+    2054,
+    2053,
+    2175,
+    2337,
+    1492,
+    1891,
+    1760,
+    2191,
+    1974,
+    2699,
+    187,
+    1528,
+    1643,
+    1465,
+    1361,
+    2317,
+    2296,
+    0
+   ],
+   "rankChange": -11
   }
  ]
 }
