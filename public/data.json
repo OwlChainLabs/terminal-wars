@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T07:07:24.184Z",
+ "updatedAt": "2027-01-01T17:33:10.637Z",
  "source": "defillama, daily revenue, solana chain only",
  "terminals": [
   {
@@ -9,15 +9,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/axiom",
    "twitter": "AxiomExchange",
    "stale": false,
-   "lastDay": "2026-12-30",
-   "d1": 137991,
-   "d1prev": 147303,
-   "d7": 878041,
-   "d7prev": 735940,
-   "d30": 4005786,
-   "d30prev": 6258164,
+   "lastDay": "2026-12-31",
+   "d1": 113002,
+   "d1prev": 137991,
+   "d7": 871736,
+   "d7prev": 699633,
+   "d30": 3905428,
+   "d30prev": 6471524,
    "spark": [
-    213360,
     165395,
     169955,
     120652,
@@ -46,7 +45,8 @@
     107761,
     135833,
     147303,
-    137991
+    137991,
+    113002
    ],
    "rankChange": 0
   },
@@ -57,15 +57,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/fomo-wallet",
    "twitter": "fomo",
    "stale": false,
-   "lastDay": "2026-12-29",
-   "d1": 90903,
-   "d1prev": 84710,
-   "d7": 612370,
-   "d7prev": 671399,
-   "d30": 2951925,
-   "d30prev": 4675961,
+   "lastDay": "2026-12-31",
+   "d1": 92918,
+   "d1prev": 90903,
+   "d7": 603471,
+   "d7prev": 660312,
+   "d30": 2942256,
+   "d30prev": 4778548,
    "spark": [
-    102587,
     114768,
     127726,
     134423,
@@ -94,7 +93,8 @@
     81092,
     70283,
     84710,
-    90903
+    90903,
+    92918
    ],
    "rankChange": 0
   },
@@ -297,15 +297,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/ave.ai",
    "twitter": "AveaiGlobal",
    "stale": false,
-   "lastDay": "2026-12-30",
-   "d1": 3333,
-   "d1prev": 3334,
-   "d7": 18142,
-   "d7prev": 11552,
-   "d30": 77904,
-   "d30prev": 100833,
+   "lastDay": "2026-12-31",
+   "d1": 3615,
+   "d1prev": 3333,
+   "d7": 21757,
+   "d7prev": 8663,
+   "d30": 78939,
+   "d30prev": 103413,
    "spark": [
-    2580,
     3557,
     3924,
     2829,
@@ -334,7 +333,8 @@
     2128,
     2907,
     3334,
-    3333
+    3333,
+    3615
    ],
    "rankChange": 0
   },
@@ -393,15 +393,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/moonshot.money",
    "twitter": "moonshot",
    "stale": false,
-   "lastDay": "2026-12-30",
-   "d1": 1895,
-   "d1prev": 2297,
-   "d7": 12206,
-   "d7prev": 11522,
-   "d30": 57243,
-   "d30prev": 68702,
+   "lastDay": "2026-12-31",
+   "d1": 2036,
+   "d1prev": 1895,
+   "d7": 12327,
+   "d7prev": 11842,
+   "d30": 57152,
+   "d30prev": 70829,
    "spark": [
-    2127,
     1574,
     3256,
     3203,
@@ -430,9 +429,58 @@
     1551,
     1898,
     2297,
-    1895
+    1895,
+    2036
    ],
    "rankChange": 0
+  },
+  {
+   "name": "Bloom Trading Bot",
+   "slug": "bloom-trading-bot",
+   "category": "Telegram Bot",
+   "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
+   "twitter": "BloomTrading",
+   "stale": false,
+   "lastDay": "2026-12-31",
+   "d1": 1264,
+   "d1prev": 0,
+   "d7": 10346,
+   "d7prev": 12230,
+   "d30": 73286,
+   "d30prev": 92547,
+   "spark": [
+    19866,
+    2509,
+    564,
+    2260,
+    3393,
+    2669,
+    925,
+    1958,
+    2018,
+    2277,
+    2160,
+    2054,
+    2053,
+    2175,
+    2337,
+    1492,
+    1891,
+    1760,
+    2191,
+    1974,
+    2699,
+    187,
+    1528,
+    1643,
+    1465,
+    1361,
+    2317,
+    2296,
+    0,
+    1264
+   ],
+   "rankChange": 10
   },
   {
    "name": "BONKbot",
@@ -480,7 +528,7 @@
     492,
     1086
    ],
-   "rankChange": 4
+   "rankChange": 2
   },
   {
    "name": "Maestro",
@@ -528,7 +576,7 @@
     1736,
     904
    ],
-   "rankChange": 0
+   "rankChange": -2
   },
   {
    "name": "Telemetry",
@@ -576,7 +624,7 @@
     210,
     471
    ],
-   "rankChange": 5
+   "rankChange": 3
   },
   {
    "name": "Pepeboost",
@@ -624,7 +672,7 @@
     548,
     431
    ],
-   "rankChange": -1
+   "rankChange": -3
   },
   {
    "name": "SolTradingBot",
@@ -633,15 +681,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/soltradingbot",
    "twitter": "SolTradingBot",
    "stale": false,
-   "lastDay": "2026-12-30",
-   "d1": 382,
-   "d1prev": 426,
-   "d7": 2327,
-   "d7prev": 3184,
-   "d30": 10293,
-   "d30prev": 14231,
+   "lastDay": "2026-12-31",
+   "d1": 376,
+   "d1prev": 382,
+   "d7": 2452,
+   "d7prev": 3052,
+   "d30": 10333,
+   "d30prev": 14567,
    "spark": [
-    336,
     222,
     288,
     229,
@@ -670,9 +717,10 @@
     340,
     360,
     426,
-    382
+    382,
+    376
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "RayBot",
@@ -720,7 +768,7 @@
     52,
     372
    ],
-   "rankChange": 5
+   "rankChange": 3
   },
   {
    "name": "MEVX",
@@ -768,7 +816,7 @@
     533,
     203
    ],
-   "rankChange": -3
+   "rankChange": -5
   },
   {
    "name": "copyfomo",
@@ -777,15 +825,14 @@
    "logo": "https://icons.llamao.fi/icons/protocols/copyfomo",
    "twitter": "copytop_",
    "stale": false,
-   "lastDay": "2026-12-30",
-   "d1": 149,
-   "d1prev": 170,
-   "d7": 1347,
-   "d7prev": 1437,
-   "d30": 6281.15,
-   "d30prev": 15533,
+   "lastDay": "2026-12-31",
+   "d1": 164,
+   "d1prev": 149,
+   "d7": 1294,
+   "d7prev": 1654,
+   "d30": 6277.15,
+   "d30prev": 15701,
    "spark": [
-    168,
     228,
     302,
     223,
@@ -814,9 +861,10 @@
     120,
     366,
     170,
-    149
+    149,
+    164
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "Matcha",
@@ -864,7 +912,7 @@
     85.63,
     22.89
    ],
-   "rankChange": 1
+   "rankChange": -1
   },
   {
    "name": "Maxbid",
@@ -912,7 +960,7 @@
     214,
     16
    ],
-   "rankChange": -3
+   "rankChange": -5
   },
   {
    "name": "BullX",
@@ -931,54 +979,6 @@
    "spark": [
     4.64
    ]
-  },
-  {
-   "name": "Bloom Trading Bot",
-   "slug": "bloom-trading-bot",
-   "category": "Telegram Bot",
-   "logo": "https://icons.llamao.fi/icons/protocols/bloom-trading-bot",
-   "twitter": "BloomTrading",
-   "stale": false,
-   "lastDay": "2026-12-30",
-   "d1": 0,
-   "d1prev": 2296,
-   "d7": 10610,
-   "d7prev": 12194,
-   "d30": 73199,
-   "d30prev": 91370,
-   "spark": [
-    1177,
-    19866,
-    2509,
-    564,
-    2260,
-    3393,
-    2669,
-    925,
-    1958,
-    2018,
-    2277,
-    2160,
-    2054,
-    2053,
-    2175,
-    2337,
-    1492,
-    1891,
-    1760,
-    2191,
-    1974,
-    2699,
-    187,
-    1528,
-    1643,
-    1465,
-    1361,
-    2317,
-    2296,
-    0
-   ],
-   "rankChange": -10
   }
  ]
 }
